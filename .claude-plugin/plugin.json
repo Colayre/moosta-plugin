@@ -11,7 +11,7 @@
   "homepage": "https://moosta.ai/help/use-moosta-from-an-ai-app/",
   "license": "MIT",
   "keywords": ["family", "household", "chores", "calendar", "shopping list", "meal planning", "carpool"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://moosta.ai/help/use-moosta-from-an-ai-app/",
   "supportUrl": "https://moosta.ai/help/",
   "privacyPolicyUrl": "https://moosta.ai/privacy",
