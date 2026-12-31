@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moosta": {
+      "type": "http",
+      "url": "https://api.moosta.ai/mcp"
+    }
+  }
+}

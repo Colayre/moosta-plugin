@@ -1,0 +1,19 @@
+{
+  "name": "moosta",
+  "displayName": "Moosta",
+  "version": "1.0.0",
+  "description": "Run your family’s week: chores, events, shopping lists, meals, rewards and rides.",
+  "author": {
+    "name": "Colayre, LLC",
+    "email": "support@moosta.ai",
+    "url": "https://moosta.ai"
+  },
+  "homepage": "https://moosta.ai/help/use-moosta-from-an-ai-app/",
+  "license": "MIT",
+  "keywords": ["family", "household", "chores", "calendar", "shopping list", "meal planning", "carpool"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://moosta.ai/help/use-moosta-from-an-ai-app/",
+  "supportUrl": "https://moosta.ai/help/",
+  "privacyPolicyUrl": "https://moosta.ai/privacy",
+  "termsOfServiceUrl": "https://moosta.ai/terms"
+}
