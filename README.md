@@ -21,6 +21,6 @@ It can see and change chores, events, lists, meals, recipes, rewards and rides. 
 
 You need a Moosta household on a plan that includes AI apps. In Moosta, under Settings, then Connections, you can let an app only see your household, or disconnect it.
 
-[Help](https://moosta.ai/help/use-moosta-from-an-ai-app/) · [Privacy](https://moosta.ai/privacy) · [Terms](https://moosta.ai/terms) · support@moosta.ai
+[Every tool](https://github.com/Colayre/moosta-plugin/blob/main/TOOLS.md) · [Help](https://moosta.ai/help/use-moosta-from-an-ai-app/) · [Privacy](https://moosta.ai/privacy) · [Terms](https://moosta.ai/terms) · support@moosta.ai
 
 The files here are under the MIT license. The Moosta name and picture belong to Colayre, LLC and are not part of it.
